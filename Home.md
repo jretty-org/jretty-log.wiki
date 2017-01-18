@@ -2,7 +2,8 @@
 
 ```java
   public static final Logger LOG = LogFactory.getLogger(); // Concise
-  LOG.error("Hello {}, welcome to {}", "GUYS", "jrretyLog Demo"); // use placeholder
+  // use placeholder
+  LOG.error("Hello {}, welcome to {}", "GUYS", "jrretyLog Demo");
   
   if( LOG.isDebugEnabled() ) { // Local log level control
     LOG.error(e, "Some additional tips....");
@@ -107,3 +108,4 @@ LogManager.refreshLogConfig(configFileName);
 
 ####  可以引入Log-monitor插件，在线查看和配置日志。
 
+See [Log-monitor](https://github.com/zollty-org/log-monitor).
